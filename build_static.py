@@ -13,7 +13,7 @@ def build_atelier():
 <section class="page-head page-head-wide">
   <div class="wrap">
     <p class="eyebrow"><span class="en">The house</span><span class="ar" dir="rtl">الدار</span></p>
-    <h1><span class="en">A workroom in Zamalek, since 2014</span><span class="ar" dir="rtl">ورشة في الزمالك، منذ ٢٠١٤</span></h1>
+    <h1><span class="en">A workroom in Zamalek, since 2014</span><span class="ar" dir="rtl">ورشة في الزمالك، منذ 2014</span></h1>
     <p class="page-sub"><span class="en">Four people, two machines, one long table, and a fitting room with a mirror we bought second-hand.</span><span class="ar" dir="rtl">أربعة أشخاص، ماكينتان، طاولة طويلة، وغرفة قياس بمرآة اشتريناها مستعملة.</span></p>
   </div>
 </section>
@@ -84,10 +84,10 @@ def build_appointments():
     slots = ["11:00", "12:30", "14:00", "15:30", "17:00", "18:30"]
     slot_opts = "".join(f'<option value="{s}">{s}</option>' for s in slots)
     types = [
-        ("bridal", "Bridal consultation, 90 min", "استشارة زفاف، ٩٠ دقيقة"),
-        ("fitting", "Fitting, 45 min", "قياس، ٤٥ دقيقة"),
-        ("styling", "Occasion styling, 60 min", "تنسيق مناسبة، ٦٠ دقيقة"),
-        ("bridesmaids", "Bridesmaids party, 90 min", "طقم وصيفات، ٩٠ دقيقة"),
+        ("bridal", "Bridal consultation, 90 min", "استشارة زفاف، 90 دقيقة"),
+        ("fitting", "Fitting, 45 min", "قياس، 45 دقيقة"),
+        ("styling", "Occasion styling, 60 min", "تنسيق مناسبة، 60 دقيقة"),
+        ("bridesmaids", "Bridesmaids party, 90 min", "طقم وصيفات، 90 دقيقة"),
     ]
     type_opts = "".join(f'<option value="{k}" data-en="{en}" data-ar="{ar}">{en}</option>' for k, en, ar in types)
     body = f"""
@@ -95,7 +95,7 @@ def build_appointments():
   <div class="wrap">
     <p class="eyebrow"><span class="en">Appointments</span><span class="ar" dir="rtl">المواعيد</span></p>
     <h1><span class="en">Come and try things on</span><span class="ar" dir="rtl">تعالي وجرّبي</span></h1>
-    <p class="page-sub"><span class="en">Tuesday to Saturday, 11:00 to 19:00, in the Zamalek atelier. One appointment, one guest, no charge.</span><span class="ar" dir="rtl">من الثلاثاء إلى السبت، من ١١:٠٠ إلى ١٩:٠٠، في أتيليه الزمالك. موعد واحد وشخص واحد معك ودون مقابل.</span></p>
+    <p class="page-sub"><span class="en">Tuesday to Saturday, 11:00 to 19:00, in the Zamalek atelier. One appointment, one guest, no charge.</span><span class="ar" dir="rtl">من الثلاثاء إلى السبت، من 11:00 إلى 19:00، في أتيليه الزمالك. موعد واحد وشخص واحد معك ودون مقابل.</span></p>
   </div>
 </section>
 <section class="section">
@@ -265,7 +265,7 @@ def build_contact():
         <p class="eyebrow"><span class="en">Studio</span><span class="ar" dir="rtl">الاستوديو</span></p>
         <p><span class="en">{e(BRAND['address_en'])}</span><span class="ar" dir="rtl">{e(BRAND['address_ar'])}</span></p>
         <p><a href="mailto:{BRAND['email']}">{BRAND['email']}</a><br>{e(BRAND['phone'])}</p>
-        <p class="muted"><span class="en">Tuesday–Saturday, 11:00–19:00</span><span class="ar" dir="rtl">الثلاثاء–السبت، ١١:٠٠–١٩:٠٠</span></p>
+        <p class="muted"><span class="en">Tuesday–Saturday, 11:00–19:00</span><span class="ar" dir="rtl">الثلاثاء–السبت، 11:00–19:00</span></p>
       </div>
     </aside>
   </div>
@@ -308,7 +308,7 @@ def build_size_guide():
         <ul class="tiny-list">
           <li><span class="en"><strong>Bust:</strong> around the fullest part, tape under the arms and level at the back.</span><span class="ar" dir="rtl"><strong>الصدر:</strong> حول أوسع جزء، والشريط تحت الإبطين وأفقي من الخلف.</span></li>
           <li><span class="en"><strong>Waist:</strong> the narrowest part, usually just above the navel. Do not hold your breath.</span><span class="ar" dir="rtl"><strong>الخصر:</strong> أضيق جزء، عادة أعلى السرة قليلًا. لا تحبسي نفسك.</span></li>
-          <li><span class="en"><strong>Hip:</strong> around the fullest part, about 20 cm below the waist.</span><span class="ar" dir="rtl"><strong>الأرداف:</strong> حول أوسع جزء، نحو ٢٠ سم أسفل الخصر.</span></li>
+          <li><span class="en"><strong>Hip:</strong> around the fullest part, about 20 cm below the waist.</span><span class="ar" dir="rtl"><strong>الأرداف:</strong> حول أوسع جزء، نحو 20 سم أسفل الخصر.</span></li>
           <li><span class="en"><strong>Height:</strong> barefoot, against a wall, and tell us the heel you plan to wear.</span><span class="ar" dir="rtl"><strong>الطول:</strong> حافية، وظهرك إلى الحائط، وأخبرينا بطول الكعب الذي تنوين لبسه.</span></li>
         </ul>
       </div>
@@ -349,7 +349,7 @@ def build_legal():
       </section>
       <section id="shipping">
         <h2><span class="en">Shipping</span><span class="ar" dir="rtl">الشحن</span></h2>
-        <p><span class="en">We ship worldwide with DHL. Shipping is complimentary on orders over $400; below that it is quoted at checkout by destination. Import duties and taxes are the client's responsibility. Orders inside Egypt are delivered by courier in two to four working days.</span><span class="ar" dir="rtl">نشحن عالميًا مع DHL. الشحن مجاني للطلبات فوق ٤٠٠ دولار؛ وما دون ذلك يُحسب عند الدفع حسب الوجهة. الرسوم الجمركية والضرائب على العميلة. الطلبات داخل مصر تُسلّم بشركة شحن في يومين إلى أربعة أيام عمل.</span></p>
+        <p><span class="en">We ship worldwide with DHL. Shipping is complimentary on orders over $400; below that it is quoted at checkout by destination. Import duties and taxes are the client's responsibility. Orders inside Egypt are delivered by courier in two to four working days.</span><span class="ar" dir="rtl">نشحن عالميًا مع DHL. الشحن مجاني للطلبات فوق 400 دولار؛ وما دون ذلك يُحسب عند الدفع حسب الوجهة. الرسوم الجمركية والضرائب على العميلة. الطلبات داخل مصر تُسلّم بشركة شحن في يومين إلى أربعة أيام عمل.</span></p>
       </section>
       <section id="returns">
         <h2><span class="en">Returns and exchanges</span><span class="ar" dir="rtl">الاسترجاع والتبديل</span></h2>
@@ -406,7 +406,7 @@ def build_cart_checkout():
     <div>
       <form class="form" id="checkoutForm" novalidate>
         <fieldset>
-          <legend><span class="en">1 · Delivery</span><span class="ar" dir="rtl">١ · التسليم</span></legend>
+          <legend><span class="en">1 · Delivery</span><span class="ar" dir="rtl">1 · التسليم</span></legend>
           <div class="field-row">
             <label class="field"><span class="label"><span class="en">Full name</span><span class="ar" dir="rtl">الاسم بالكامل</span></span><input name="name" required autocomplete="name"></label>
             <label class="field"><span class="label"><span class="en">Email</span><span class="ar" dir="rtl">البريد الإلكتروني</span></span><input name="email" type="email" required autocomplete="email"></label>
@@ -431,7 +431,7 @@ def build_cart_checkout():
           </div>
         </fieldset>
         <fieldset>
-          <legend><span class="en">2 · Payment</span><span class="ar" dir="rtl">٢ · الدفع</span></legend>
+          <legend><span class="en">2 · Payment</span><span class="ar" dir="rtl">2 · الدفع</span></legend>
           <p class="form-note"><span class="en">Demonstration checkout. Choose a method and a reference will be issued; no card details are collected and nothing is charged.</span><span class="ar" dir="rtl">دفع تجريبي. اختاري طريقة وسيصدر مرجع؛ لا تُجمع بيانات بطاقة ولا يُخصم مبلغ.</span></p>
           <div class="pay-opts">
             <label class="pay-opt"><input type="radio" name="pay" value="card" checked><span><span class="en">Card (demo)</span><span class="ar" dir="rtl">بطاقة (تجريبي)</span></span></label>
@@ -521,7 +521,7 @@ def build_404():
     body = """
 <section class="page-head notfound">
   <div class="wrap">
-    <p class="eyebrow"><span class="en">404</span><span class="ar" dir="rtl">٤٠٤</span></p>
+    <p class="eyebrow"><span class="en">404</span><span class="ar" dir="rtl">404</span></p>
     <h1><span class="en">This rail is empty</span><span class="ar" dir="rtl">هذا الرف فارغ</span></h1>
     <p class="page-sub"><span class="en">The page you asked for is not here. The collection is.</span><span class="ar" dir="rtl">الصفحة التي طلبتها ليست هنا. المجموعة موجودة.</span></p>
     <p class="nf-cta"><a class="btn btn-solid" href="/shop"><span class="en">Shop all dresses</span><span class="ar" dir="rtl">كل الفساتين</span></a> <a class="btn btn-ghost" href="/"><span class="en">Home</span><span class="ar" dir="rtl">الرئيسية</span></a></p>
@@ -576,7 +576,7 @@ def build_credits():
         <tbody>{rows}</tbody>
       </table>
     </div>
-    <p class="form-note" style="margin-top:22px"><span class="en">Pexels License: free to use, no attribution required — credited here anyway. Images are cropped to a 4:5 frame for the product cards.</span><span class="ar" dir="rtl">ترخيص Pexels: الاستخدام مجاني دون إلزام بالإشارة — ونذكرها هنا على أي حال. الصور مقصوصة إلى ٤:٥ لكروت المنتجات.</span></p>
+    <p class="form-note" style="margin-top:22px"><span class="en">Pexels License: free to use, no attribution required — credited here anyway. Images are cropped to a 4:5 frame for the product cards.</span><span class="ar" dir="rtl">ترخيص Pexels: الاستخدام مجاني دون إلزام بالإشارة — ونذكرها هنا على أي حال. الصور مقصوصة إلى 4:5 لكروت المنتجات.</span></p>
   </div>
 </section>
 """

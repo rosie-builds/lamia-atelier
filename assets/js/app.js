@@ -448,7 +448,7 @@
       var lines = o.lines.map(function (l) { return '<span>' + esc(l.name) + ' · ' + esc(l.size) + ' × ' + l.qty + ' — ' + money(l.price * l.qty) + '</span>'; }).join("");
       var d = new Date(o.date);
       return '<article class="order-card"><header><div><h3>' + o.ref + '</h3>' +
-        '<p class="card-meta">' + d.toLocaleDateString(isAr() ? "ar-EG" : "en-GB", { day: "numeric", month: "long", year: "numeric" }) + ' · ' + esc(o.city || "") + '</p></div>' +
+        '<p class="card-meta">' + d.toLocaleDateString(isAr() ? "ar-EG-u-nu-latn" : "en-GB", { day: "numeric", month: "long", year: "numeric" }) + ' · ' + esc(o.city || "") + '</p></div>' +
         '<strong>' + money(o.total) + '</strong></header>' +
         '<div class="order-lines">' + lines + '</div>' +
         '<p class="drawer-note">' + pick("Status: in cutting. Demonstration order, nothing was charged.", "الحالة: في القص. طلب تجريبي، لم يُخصم شيء.") + '</p></article>';

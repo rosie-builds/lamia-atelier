@@ -12,7 +12,7 @@ BRAND = {
     "email": "studio@lamia-atelier.com",
     "phone": "+20 2 2735 4400",
     "address_en": "14 Sharia El Nil, Zamalek, Cairo",
-    "address_ar": "١٤ شارع النيل، الزمالك، القاهرة",
+    "address_ar": "14 شارع النيل، الزمالك، القاهرة",
 }
 
 CATEGORIES = [

@@ -88,9 +88,9 @@ def header(active=""):
     nav = "".join(parts)
     return f"""<div class="announce">
   <div class="announce-track">
-    <span class="en">Made to order in Cairo, 10–14 days</span><span class="ar" dir="rtl">تُصنع حسب الطلب في القاهرة، ١٠–١٤ يومًا</span>
+    <span class="en">Made to order in Cairo, 10–14 days</span><span class="ar" dir="rtl">تُصنع حسب الطلب في القاهرة، 10–14 يومًا</span>
     <span class="dot">·</span>
-    <span class="en">Complimentary worldwide shipping over $400</span><span class="ar" dir="rtl">شحن مجاني عالميًا فوق ٤٠٠ دولار</span>
+    <span class="en">Complimentary worldwide shipping over $400</span><span class="ar" dir="rtl">شحن مجاني عالميًا فوق 400 دولار</span>
     <span class="dot">·</span>
     <span class="en">Bridal by appointment</span><span class="ar" dir="rtl">الزفاف بموعد مسبق</span>
   </div>
@@ -224,7 +224,7 @@ def footer():
     <div class="drawer-body" id="cartLines"></div>
     <div class="drawer-foot">
       <div class="drawer-total"><span><span class="en">Subtotal</span><span class="ar" dir="rtl">الإجمالي</span></span><strong id="cartSubtotal">$0</strong></div>
-      <p class="drawer-note"><span class="en">Shipping and duties calculated at checkout. Made-to-order pieces ship in 10–14 days.</span><span class="ar" dir="rtl">يُحسب الشحن والرسوم عند الدفع. القطع المصنوعة حسب الطلب تُشحن في ١٠–١٤ يومًا.</span></p>
+      <p class="drawer-note"><span class="en">Shipping and duties calculated at checkout. Made-to-order pieces ship in 10–14 days.</span><span class="ar" dir="rtl">يُحسب الشحن والرسوم عند الدفع. القطع المصنوعة حسب الطلب تُشحن في 10–14 يومًا.</span></p>
       <a class="btn btn-solid btn-wide" href="/checkout"><span class="en">Checkout</span><span class="ar" dir="rtl">إتمام الشراء</span></a>
       <a class="btn btn-ghost btn-wide" href="/cart"><span class="en">View bag</span><span class="ar" dir="rtl">عرض الحقيبة</span></a>
     </div>

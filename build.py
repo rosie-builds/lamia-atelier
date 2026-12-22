@@ -86,7 +86,7 @@ def build_home():
     <img src="/assets/img/editorial/hero-courtyard.jpg" alt="A model in an ivory silk gown in a sunlit Cairo courtyard" data-alt-en="A model in an ivory silk gown in a sunlit Cairo courtyard" data-alt-ar="عارضة بفستان حرير عاجي في فناء مشمس بالقاهرة" width="2400" height="1350">
   </div>
   <div class="hero-inner">
-    <p class="eyebrow eyebrow-light"><span class="en">Autumn / Winter 2026</span><span class="ar" dir="rtl">خريف وشتاء ٢٠٢٦</span></p>
+    <p class="eyebrow eyebrow-light"><span class="en">Autumn / Winter 2026</span><span class="ar" dir="rtl">خريف وشتاء 2026</span></p>
     <h1 class="hero-title">
       <span class="en">Dresses for the<br>occasions of a life</span>
       <span class="ar" dir="rtl">فساتين لكل<br>مناسبة في حياتك</span>
@@ -103,7 +103,7 @@ def build_home():
   </a>
 </section>
 
-<section class="strip"><div class="strip-track"><span><span class="en">Made to order · 10–14 days</span><span class="ar" dir="rtl">تُصنع حسب الطلب · ١٠–١٤ يومًا</span></span><i>◆</i><span><span class="en">Cut and finished in Cairo</span><span class="ar" dir="rtl">تُقص وتُنهى في القاهرة</span></span><i>◆</i><span><span class="en">Sizes XS–XL and made to measure</span><span class="ar" dir="rtl">مقاسات XS–XL وحسب الطلب</span></span><i>◆</i><span><span class="en">Three fittings for bridal</span><span class="ar" dir="rtl">ثلاثة قياسات للزفاف</span></span><i>◆</i><span><span class="en">Complimentary shipping over $400</span><span class="ar" dir="rtl">شحن مجاني فوق ٤٠٠ دولار</span></span><i>◆</i><span><span class="en">Made to order · 10–14 days</span><span class="ar" dir="rtl">تُصنع حسب الطلب · ١٠–١٤ يومًا</span></span><i>◆</i><span><span class="en">Cut and finished in Cairo</span><span class="ar" dir="rtl">تُقص وتُنهى في القاهرة</span></span><i>◆</i><span><span class="en">Sizes XS–XL and made to measure</span><span class="ar" dir="rtl">مقاسات XS–XL وحسب الطلب</span></span><i>◆</i><span><span class="en">Three fittings for bridal</span><span class="ar" dir="rtl">ثلاثة قياسات للزفاف</span></span><i>◆</i><span><span class="en">Complimentary shipping over $400</span><span class="ar" dir="rtl">شحن مجاني فوق ٤٠٠ دولار</span></span><i>◆</i></div></section>
+<section class="strip"><div class="strip-track"><span><span class="en">Made to order · 10–14 days</span><span class="ar" dir="rtl">تُصنع حسب الطلب · 10–14 يومًا</span></span><i>◆</i><span><span class="en">Cut and finished in Cairo</span><span class="ar" dir="rtl">تُقص وتُنهى في القاهرة</span></span><i>◆</i><span><span class="en">Sizes XS–XL and made to measure</span><span class="ar" dir="rtl">مقاسات XS–XL وحسب الطلب</span></span><i>◆</i><span><span class="en">Three fittings for bridal</span><span class="ar" dir="rtl">ثلاثة قياسات للزفاف</span></span><i>◆</i><span><span class="en">Complimentary shipping over $400</span><span class="ar" dir="rtl">شحن مجاني فوق 400 دولار</span></span><i>◆</i><span><span class="en">Made to order · 10–14 days</span><span class="ar" dir="rtl">تُصنع حسب الطلب · 10–14 يومًا</span></span><i>◆</i><span><span class="en">Cut and finished in Cairo</span><span class="ar" dir="rtl">تُقص وتُنهى في القاهرة</span></span><i>◆</i><span><span class="en">Sizes XS–XL and made to measure</span><span class="ar" dir="rtl">مقاسات XS–XL وحسب الطلب</span></span><i>◆</i><span><span class="en">Three fittings for bridal</span><span class="ar" dir="rtl">ثلاثة قياسات للزفاف</span></span><i>◆</i><span><span class="en">Complimentary shipping over $400</span><span class="ar" dir="rtl">شحن مجاني فوق 400 دولار</span></span><i>◆</i></div></section>
 
 <section class="section" id="newin">
   <div class="wrap">
@@ -142,7 +142,7 @@ def build_home():
   <div class="split-txt reveal">
     <p class="eyebrow"><span class="en">The atelier</span><span class="ar" dir="rtl">الأتيليه</span></p>
     <h2><span class="en">A dress takes as long as it takes</span><span class="ar" dir="rtl">الفستان يأخذ وقته كما ينبغي</span></h2>
-    <p><span class="en">We cut to order because bodies are not standard. Each piece is measured, cut, basted and finished by the same four hands in Zamalek, in a room that has been a workshop since 2014.</span><span class="ar" dir="rtl">نقص حسب الطلب لأن الأجساد ليست مقاسات جاهزة. كل قطعة تُقاس وتُقص وتُجمع وتُنهى بنفس الأيدي الأربع في الزمالك، في غرفة تعمل كورشة منذ ٢٠١٤.</span></p>
+    <p><span class="en">We cut to order because bodies are not standard. Each piece is measured, cut, basted and finished by the same four hands in Zamalek, in a room that has been a workshop since 2014.</span><span class="ar" dir="rtl">نقص حسب الطلب لأن الأجساد ليست مقاسات جاهزة. كل قطعة تُقاس وتُقص وتُجمع وتُنهى بنفس الأيدي الأربع في الزمالك، في غرفة تعمل كورشة منذ 2014.</span></p>
     <p><span class="en">Bridal gowns include three fittings. Everything else arrives with a hem you can have let down, and a size exchange inside fourteen days.</span><span class="ar" dir="rtl">فساتين الزفاف تشمل ثلاثة قياسات. وما عداها يصل بحاشية قابلة للتطويل، وتغيير مقاس خلال أربعة عشر يومًا.</span></p>
     <a class="link-arrow" href="/atelier"><span class="en">Inside the atelier</span><span class="ar" dir="rtl">داخل الأتيليه</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
   </div>
@@ -165,7 +165,7 @@ def build_home():
         <p class="eyebrow"><span class="en">Chosen often</span><span class="ar" dir="rtl">الأكثر اختيارًا</span></p>
         <h2><span class="en">Signature pieces</span><span class="ar" dir="rtl">القطع المميزة</span></h2>
       </div>
-      <a class="link-arrow" href="/shop"><span class="en">Shop all 56</span><span class="ar" dir="rtl">كل الـ٥٦</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+      <a class="link-arrow" href="/shop"><span class="en">Shop all 56</span><span class="ar" dir="rtl">كل الـ56</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
     </div>
     <div class="grid-4 reveal">{"".join(product_card(p, i) for i, p in enumerate(sig))}</div>
   </div>
@@ -340,7 +340,7 @@ def build_products():
       <details open>
         <summary><span class="en">Details &amp; finishing</span><span class="ar" dir="rtl">التفاصيل والتشطيب</span></summary>
         <ul>
-          <li><span class="en">Cut to order in our Zamalek atelier, 10–14 days.</span><span class="ar" dir="rtl">يُقص حسب الطلب في أتيليه الزمالك، ١٠–١٤ يومًا.</span></li>
+          <li><span class="en">Cut to order in our Zamalek atelier, 10–14 days.</span><span class="ar" dir="rtl">يُقص حسب الطلب في أتيليه الزمالك، 10–14 يومًا.</span></li>
           <li><span class="en">Fully lined; internal seams bound by hand.</span><span class="ar" dir="rtl">مبطن بالكامل؛ الخطوط الداخلية مشغولة يدويًا.</span></li>
           <li><span class="en">Concealed zip, hook and eye at the top.</span><span class="ar" dir="rtl">سحاب مخفي وخطاف عند الأعلى.</span></li>
           <li><span class="en">Sizes XS–XL, or made to measure at no extra cost.</span><span class="ar" dir="rtl">مقاسات XS–XL أو حسب المقاس دون مقابل.</span></li>
@@ -357,8 +357,8 @@ def build_products():
       <details>
         <summary><span class="en">Shipping &amp; returns</span><span class="ar" dir="rtl">الشحن والاسترجاع</span></summary>
         <ul>
-          <li><span class="en">Ships worldwide; complimentary over $400.</span><span class="ar" dir="rtl">شحن عالمي؛ مجاني فوق ٤٠٠ دولار.</span></li>
-          <li><span class="en">Size exchange within 14 days of delivery.</span><span class="ar" dir="rtl">تغيير المقاس خلال ١٤ يومًا من الاستلام.</span></li>
+          <li><span class="en">Ships worldwide; complimentary over $400.</span><span class="ar" dir="rtl">شحن عالمي؛ مجاني فوق 400 دولار.</span></li>
+          <li><span class="en">Size exchange within 14 days of delivery.</span><span class="ar" dir="rtl">تغيير المقاس خلال 14 يومًا من الاستلام.</span></li>
           <li><span class="en">Made-to-measure and bridal pieces are final sale.</span><span class="ar" dir="rtl">القطع حسب المقاس والزفاف غير قابلة للاسترجاع.</span></li>
         </ul>
       </details>
