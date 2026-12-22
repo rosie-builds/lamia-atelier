@@ -4,7 +4,7 @@ A fictional Cairo dress house, built as a design demonstration: 56 made-to-order
 across eight occasions, in English and Arabic (full RTL), light and dark, no build step
 and no external services.
 
-Live: (added after deploy)
+Live: https://rosie-builds.github.io/lamia-atelier/
 
 ## What is in here
 
@@ -34,6 +34,13 @@ checks use the `.html` paths, e.g. `python3 -m http.server 8765` then `/shop.htm
 Vanilla JavaScript, no framework. Bag, wishlist, orders and appointments live in
 `localStorage`; the studio reads the same keys. Filters, sorting and search run client
 side over the rendered cards. Theme and language persist per browser.
+
+## Photography
+
+56 photographs, licensed from Pexels and used under the Pexels License. They live in
+`assets/img/products/` as 900 px and 450 px webp (cropped 4:5), not hotlinked. Every
+photographer and source is listed on `/credits` and in `stock/credits.json`; the footer
+and `/legal` link to that page. No AI-generated imagery is used.
 
 ## Notes on the fiction
 
