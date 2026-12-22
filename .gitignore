@@ -1,0 +1,5 @@
+stock/
+ai/
+__pycache__/
+*.pyc
+_deploy/
