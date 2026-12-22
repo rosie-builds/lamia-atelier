@@ -150,6 +150,9 @@ html[data-lang="ar"] .nav-panel-cats a,html[data-lang="ar"] .nav-panel-links a{f
   .brand{align-items:flex-start}
 }
 @media(max-width:560px){
+  .head-inner{padding-inline:12px;gap:8px}
+  .head-actions{gap:0}
+  .icon-btn{width:33px;height:33px}
   .brand-mark{font-size:21px}
   .brand-sub{font-size:7.5px}
   .head-actions .wish-link,.head-actions a[href="/orders"]{display:none}
