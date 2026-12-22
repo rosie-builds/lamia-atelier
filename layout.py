@@ -285,6 +285,19 @@ def product_card(p, index=0):
 def _prefix(h):
     if not BASE:
         return h
+    import re as _re
+
+    def fix_href(m):
+        attr, val = m.group(1), m.group(2)
+        if not val.startswith("/") or val.startswith("//"):
+            return m.group(0)
+        head, _, frag = val.partition("#")
+        path, q, query = head.partition("?")
+        if "." not in path.rsplit("/", 1)[-1] and not path.endswith("/"):
+            path = path + ".html"
+        return f'{attr}="{path}{q}{query}{("#" + frag) if frag else ""}"'
+
+    h = _re.sub(r'(href|action)="(/[^"]*)"', fix_href, h)
     h = h.replace('href="/', 'href="' + BASE + '/')
     h = h.replace('src="/', 'src="' + BASE + '/')
     h = h.replace('data-src="/', 'data-src="' + BASE + '/')

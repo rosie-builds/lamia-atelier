@@ -130,7 +130,7 @@
     var name = pick(p.name, p.nameAr);
     var meta = pick(p.colour + " · " + p.fabric, p.fabricAr + " · " + p.colourAr);
     return '<div class="cart-line">' +
-      '<a href="' + B + '/product/' + p.slug + '"><img src="' + p.img + '" alt="' + esc(name) + '"></a>' +
+      '<a href="' + B + '/product/' + p.slug + '.html"><img src="' + p.img + '" alt="' + esc(name) + '"></a>' +
       '<div><h4>' + esc(name) + '</h4><p class="cl-meta">' + esc(meta) + ' · ' + esc(l.size) + '</p>' +
       '<div class="qty"><button data-qty="-1" data-i="' + i + '" aria-label="minus">−</button><span>' + l.qty + '</span><button data-qty="1" data-i="' + i + '" aria-label="plus">+</button></div></div>' +
       '<div class="cl-right"><span class="cl-price">' + money(p.price * l.qty) + '</span>' +
@@ -206,11 +206,11 @@
     grid.innerHTML = w.map(function (slug) {
       var p = P[slug];
       if (!p) return "";
-      return '<article class="card"><a class="card-media" href="' + B + '/product/' + p.slug + '">' +
+      return '<article class="card"><a class="card-media" href="' + B + '/product/' + p.slug + '.html">' +
         '<img src="' + p.img + '" alt="' + esc(pick(p.name, p.nameAr)) + '"></a>' +
         '<button class="wish-btn" data-wish="' + p.slug + '" aria-pressed="true" aria-label="' + pick("Remove", "إزالة") + '">' +
         '<svg viewBox="0 0 20 20"><path d="M10 16.5S3.5 12.4 3.5 7.9A3.4 3.4 0 0110 5.6a3.4 3.4 0 016.5 2.3c0 4.5-6.5 8.6-6.5 8.6z"/></svg></button>' +
-        '<div class="card-info"><h3><a href="/product/' + p.slug + '">' + esc(pick(p.name, p.nameAr)) + '</a></h3>' +
+        '<div class="card-info"><h3><a href="' + B + '/product/' + p.slug + '.html">' + esc(pick(p.name, p.nameAr)) + '</a></h3>' +
         '<p class="card-meta">' + esc(pick(p.colour + " " + p.fabric.toLowerCase(), p.fabricAr + " " + p.colourAr)) + '</p>' +
         '<p class="card-price">' + money(p.price) + '</p></div></article>';
     }).join("");
@@ -256,7 +256,7 @@
       return (p.name + " " + p.nameAr + " " + p.colour + " " + p.colourAr + " " + p.fabric + " " + p.fabricAr + " " + p.cat).toLowerCase().indexOf(q) > -1;
     }).slice(0, 8);
     results.innerHTML = list.map(function (p) {
-      return '<a class="sr-card" href="' + B + '/product/' + p.slug + '"><img src="' + p.img + '" alt=""><h4>' +
+      return '<a class="sr-card" href="' + B + '/product/' + p.slug + '.html"><img src="' + p.img + '" alt=""><h4>' +
         esc(pick(p.name, p.nameAr)) + '</h4><p>' + money(p.price) + '</p></a>';
     }).join("") || '<p class="st-empty">' + pick("No match. Try “satin”, “bridal”, “olive”.", "لا نتيجة. جرّبي «ساتان» أو «زفاف» أو «زيتي».") + '</p>';
   }
@@ -313,7 +313,7 @@
       chip.addEventListener("click", function () {
         var v = chip.getAttribute("data-value");
         if (isCollection && v !== grid.getAttribute("data-coll")) {
-          location.href = B + "/shop?cat=" + v; return;
+          location.href = B + "/shop.html?cat=" + v; return;
         }
         $$(".chip[data-filter='cat']").forEach(function (c) { c.classList.remove("is-on"); });
         chip.classList.add("is-on");
