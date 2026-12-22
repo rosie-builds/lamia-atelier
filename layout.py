@@ -302,6 +302,7 @@ def _prefix(h):
     h = h.replace('src="/', 'src="' + BASE + '/')
     h = h.replace('data-src="/', 'data-src="' + BASE + '/')
     h = h.replace(', /assets/', ', ' + BASE + '/assets/')
+    h = h.replace('srcset="/', 'srcset="' + BASE + '/')
     h = h.replace('action="/', 'action="' + BASE + '/')
     return h
 
