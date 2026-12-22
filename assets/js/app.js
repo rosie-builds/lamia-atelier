@@ -511,6 +511,8 @@
   var gate = $("#studioGate"), app = $("#studioApp");
   if (gate && app) {
     var CODE = "studio-lamia";
+    var qp = new URLSearchParams(location.search).get("code");
+    if (qp === CODE) { sessionStorage.setItem("lamia-studio", "1"); }
     if (sessionStorage.getItem("lamia-studio") === "1") { gate.setAttribute("hidden", ""); app.removeAttribute("hidden"); initStudio(); }
     $("#studioForm").addEventListener("submit", function (e) {
       e.preventDefault();
